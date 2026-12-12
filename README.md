@@ -10,7 +10,7 @@
 </p>
 
 <h1 align="center"> Hi, I'm SurrealArts (tshch.b) </h1>
-<p align="center"> I tinker hardware and dabble in software. Mathematician first, forced to become an engineer. </p>
+<p align="center"> I eat kernels for breakfast in plates made of LLVM IR. (Was a Mathematician too) </p>
 
 ---
 
